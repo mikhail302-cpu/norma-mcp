@@ -24,13 +24,13 @@
 Строка для вставки (удалённый облачный сервис, помечается значком ☁️):
 
 ```markdown
-- [mikhail302-cpu/norma-mcp](https://github.com/mikhail302-cpu/norma-mcp) ☁️ - Российские законы и судебная практика для нейросетей: нормы в редакции на дату, поиск практики высших и кассационных судов, ссылки на акты и проверка цитат. Платная подписка, 7 дней бесплатно.
+- [mikhail302-cpu/norma-mcp](https://github.com/mikhail302-cpu/norma-mcp) ☁️ - Российские законы и судебная практика для нейросетей: нормы в редакции на дату, поиск практики высших и кассационных судов, проверка цитат. Платная подписка, 7 дней бесплатно.
 ```
 
 English variant:
 
 ```markdown
-- [mikhail302-cpu/norma-mcp](https://github.com/mikhail302-cpu/norma-mcp) ☁️ - Russian legislation and court practice for AI assistants: norms in the edition on a date, court-practice search with links to acts, citation checking. Paid subscription, 7-day trial.
+- [mikhail302-cpu/norma-mcp](https://github.com/mikhail302-cpu/norma-mcp) ☁️ - Russian legislation and court practice for AI assistants: norms in the edition on a date, court-practice search, citation checking. Paid subscription, 7-day trial.
 ```
 
 Что нужно: форк, правка README.md в алфавитном порядке, PR с описанием; ссылка на репозиторий с README.
@@ -46,19 +46,19 @@ English variant:
 
 ## 3. Smithery
 
-Короткое описание: «Norma MCP — российские законы, кодексы и судебная практика для нейросетей; нормы в редакции на дату, практика высших и кассационных судов со ссылками, проверка цитат».
+Короткое описание: «Norma MCP — российские законы, кодексы и судебная практика для нейросетей; нормы в редакции на дату, практика высших и кассационных судов, проверка цитат».
 
 Что нужно: аккаунт на smithery.ai, публикация по URL удалённого сервера (`https://connector.normamcp.ru/mcp`), название, описание, иконка. Для серверов с OAuth Smithery может запросить карточку сервера (server card) с описанием инструментов. TODO: проверить актуальный порядок на сайте и при необходимости подготовить карточку.
 
 ## 4. Glama
 
-Короткое описание: «Legal research connector for Russian law: codes and statutes in the edition on a date, court practice with links to acts, citation verification.»
+Короткое описание: «Legal research connector for Russian law: codes and statutes in the edition on a date, court practice, citation verification.»
 
 Что нужно: Glama индексирует серверы по GitHub-репозиторию; для управления страницей сервера — добавить в репозиторий `glama.json` с указанием владельца (GitHub-логин) и подтвердить владение. Для платного удалённого сервера указать в README, что нужна подписка. TODO: проверить актуальные требования на glama.ai и существование записи с похожим названием.
 
 ## 5. mcp.so
 
-Что нужно: форма «Submit» на mcp.so: название, тип (remote / SSE / Streamable HTTP), URL, ссылка на репозиторий, описание, категория, иконка. Короткое описание: «Российские законы и судебная практика для нейросетей: нормы в редакции на дату, практика с ссылками на акты, проверка цитат. Платно, 7 дней бесплатно.» TODO: категория (Law / Research).
+Что нужно: форма «Submit» на mcp.so: название, тип (remote / SSE / Streamable HTTP), URL, ссылка на репозиторий, описание, категория, иконка. Короткое описание: «Российские законы и судебная практика для нейросетей: нормы в редакции на дату, практика, проверка цитат. Платно, 7 дней бесплатно.» TODO: категория (Law / Research).
 
 ## 6. PulseMCP
 
