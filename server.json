@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.normamcp/norma-mcp",
+  "title": "Norma MCP",
+  "description": "Russian legal research for AI apps: laws and norms in the edition on a date, court practice with links to acts, citation checking. Paid subscription, 7-day trial.",
+  "version": "1.0.0",
+  "websiteUrl": "https://normamcp.ru",
+  "icons": [
+    {
+      "src": "https://normamcp.ru/assets/norma-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://connector.normamcp.ru/mcp"
+    }
+  ]
+}
